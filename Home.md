@@ -4,12 +4,17 @@ PKI Studio MCP is an MCP server for AI-assisted PKI, ASN.1, DER, PEM, X.509, CSR
 
 Use it when you want an AI assistant to inspect certificate material, decode ASN.1 structures, resolve OIDs, compare certificates and keys, create test CSRs, or work with PKCS#12/PFX files.
 
+Current version: 0.7.2
+
 ## Start Here
 
 - [Getting Started](Getting-Started)
 - [MCP Client Configuration](MCP-Client-Configuration)
 - [Tool Guide](Tool-Guide)
 - [Security Notes](Security-Notes)
+- [HTTP Deployment](HTTP-Deployment)
+- [Testing](Testing)
+- [Development](Development)
 
 ## Main Links
 
@@ -31,3 +36,13 @@ PKI Studio MCP exposes tools for:
 - PKCS#12 / PFX reading and writing
 - ASN.1 Instance Builder DER creation
 - ASN.1 Definition Sifter candidate matching
+
+## PKI Studio Family Dependencies
+
+PKI Studio MCP uses the published PKI Studio family npm packages:
+
+- `@pkistudio/pkistudiojs`
+- `@pkistudio/certgadgets`
+- `@pkistudio/pvkgadgets`
+- `@pkistudio/asn1instancebuilder`
+- `@pkistudio/asn1defsifter`
