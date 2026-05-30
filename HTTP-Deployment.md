@@ -21,6 +21,31 @@ http://127.0.0.1:3000/healthz
 http://127.0.0.1:3000/readyz
 ```
 
+## Public Azure Demo Endpoint
+
+The public Azure Container Apps deployment is available for demonstrations and smoke tests:
+
+```text
+https://pkistudiomcp.blackfield-fee115fa.japaneast.azurecontainerapps.io
+```
+
+The Streamable HTTP MCP endpoint is:
+
+```text
+https://pkistudiomcp.blackfield-fee115fa.japaneast.azurecontainerapps.io/mcp
+```
+
+Health checks are available at:
+
+```text
+https://pkistudiomcp.blackfield-fee115fa.japaneast.azurecontainerapps.io/healthz
+https://pkistudiomcp.blackfield-fee115fa.japaneast.azurecontainerapps.io/readyz
+```
+
+This public endpoint is intended for demonstration and smoke testing. Do not send private keys, production certificates, internal certificates, sensitive PKCS#12/PFX files, or real PFX passwords to the public Azure endpoint.
+
+For real workloads, run PKI Studio MCP locally or deploy your own private, authenticated HTTP endpoint.
+
 ## Docker
 
 ```sh
@@ -41,6 +66,6 @@ The Docker image starts the HTTP server by default.
 
 ## Public Endpoint Warning
 
-Public endpoints are suitable for demonstrations and smoke tests only. Do not send private keys, production certificates, internal certificates, or sensitive PKCS#12/PFX files to a public endpoint.
+Public endpoints are suitable for demonstrations and smoke tests only. Do not send private keys, production certificates, internal certificates, sensitive PKCS#12/PFX files, or real PFX passwords to a public endpoint.
 
 For production or shared deployments, put the server behind an authenticated reverse proxy or gateway with rate limits, request body limits, logging, and controlled network egress.

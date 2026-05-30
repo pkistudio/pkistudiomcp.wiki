@@ -31,7 +31,15 @@ Use this tool only when the user explicitly wants to retrieve certificate-relate
 
 Public endpoints should be treated as demonstration and smoke testing services.
 
-Do not send private keys, production certificates, internal certificates, or sensitive PKCS#12/PFX files to a public demo endpoint.
+The public Azure demo MCP endpoint is:
+
+```text
+https://pkistudiomcp.blackfield-fee115fa.japaneast.azurecontainerapps.io/mcp
+```
+
+Do not send private keys, production certificates, internal certificates, sensitive PKCS#12/PFX files, or real PFX passwords to a public demo endpoint.
+
+For sensitive data, run a local stdio server or a private HTTP deployment that you control.
 
 ## HTTP Deployment Controls
 

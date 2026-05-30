@@ -74,6 +74,16 @@ http://127.0.0.1:3000/mcp
 
 Use remote HTTP only with clients that support Streamable HTTP MCP. For public or shared deployments, put the server behind authentication and operational controls described in [Security Notes](Security-Notes).
 
+The public Azure demo endpoint is available at:
+
+```text
+https://pkistudiomcp.blackfield-fee115fa.japaneast.azurecontainerapps.io/mcp
+```
+
+Use the public Azure endpoint only for demonstrations and smoke tests. Do not send private keys, production certificates, internal certificates, sensitive PKCS#12/PFX files, or real PFX passwords to it.
+
+For endpoint details and health check paths, see [HTTP Deployment](HTTP-Deployment).
+
 The built-in HTTP server can be tightened with these optional environment variables:
 
 - `PKISTUDIOMCP_HTTP_BEARER_TOKEN`: require `Authorization: Bearer <token>` for the MCP endpoint.
